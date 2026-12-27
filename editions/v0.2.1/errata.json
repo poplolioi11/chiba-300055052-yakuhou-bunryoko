@@ -1,0 +1,32 @@
+{
+  "base_version": "0.2.0",
+  "version": "0.2.1",
+  "base_version_doi": "10.5281/zenodo.25426538",
+  "concept_doi": "10.5281/zenodo.25426005",
+  "base_archive_sha256": "92ceb03eaafa2c4c05ccccfa257cc65d3e34a55123b57f027dacef73d43e5863",
+  "editor": "Chu, Chen-Yu",
+  "scope": "Targeted AI review of the cited locations with earlier readings visible. Not human verified.",
+  "position_convention": "Unicode code points from zero in the marked unit of the earlier text. End excluded. Approximate image bounds in pixels, [left, top, right, bottom].",
+  "entries": [
+    {
+      "id": "C001",
+      "frame": 51,
+      "unit": "051L07",
+      "start": 9,
+      "end": 10,
+      "before": "糸",
+      "after": "系",
+      "decision": "採用",
+      "reason": "五下字頂有一撇，近系。",
+      "source_image_sha256": "cac2ead47c11c2ba14db45d81d474ed4e329856f80906a01b67145d449b3c2be",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/300055052/v4/CBUL/CBUL-10669/CBUL-10669-00050.tif/full/4800,/0/default.jpg",
+      "bbox_xyxy": [
+        988,
+        753,
+        1189,
+        3028
+      ],
+      "bbox_image_sha256": "cac2ead47c11c2ba14db45d81d474ed4e329856f80906a01b67145d449b3c2be"
+    }
+  ]
+}
